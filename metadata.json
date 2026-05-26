@@ -1,0 +1,6 @@
+{
+  "name": "PixelMint AI",
+  "description": "Premium all-in-one suite of free AI image generation, smart editing, media converters, and social templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
